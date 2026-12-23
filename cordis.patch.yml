@@ -107,6 +107,7 @@
                   provider: spawn
                   toolName: subagent
                   modelSelection: true
+                  modelSelectionSettings: true
                   modelDiscovery: true
                   agentPreset: standard
           - id: tool-todo
