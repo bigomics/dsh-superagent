@@ -110,6 +110,9 @@
                   modelSelectionSettings: true
                   modelDiscovery: true
                   agentPreset: standard
+                  agentOptions:
+                    provider: openrouter
+                    model: anthropic/claude-sonnet-5.5
           - id: tool-todo
             name: '@deepseek-ai/dsh-tool-todo'
             config:
